@@ -498,13 +498,13 @@ a button ,
         text-align: center;
     }
     .projects .content {
-        height: 150vh;
+        height: 135vh;
     }
     .projects .content .projectcontent{
         flex-direction: column;
     }
     .contact .content{
-        height: 120vh;
+        height: 100vh;
         gap: 2rem;
     }
     .contact .content .contactcontent{
@@ -530,5 +530,9 @@ a button ,
     padding: 10px;
     margin: 5px;
     height: 50px;
+    }
+    .techskill h1 ,
+    .nonskill h1{
+        font-size: 27px;
     }
 }
