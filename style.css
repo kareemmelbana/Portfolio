@@ -1,0 +1,534 @@
+*{
+    margin: 0;
+    padding: 0;
+        scroll-behavior: smooth;
+}
+a{
+    color: rgb(39, 138, 138);
+    text-decoration: none;  
+    color: #eef;
+}
+ul{
+    list-style: none;
+}
+.nav{
+    z-index: 1;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 10vh;
+    background-color: rgb(20, 20, 42);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 9rem;
+}
+.nav p{
+    color: #eef;
+    font-size: 20px;
+    font-weight: 500;
+}
+.navcon ul{
+    font-size: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 3rem;
+}
+.home .navcontent {
+    padding-top: 100px;
+    height: 80vh;
+    background-color: rgb(24, 18, 29);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.home .navcontent img ,
+.about img{
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    border: 3px solid rgb(39, 138, 138);
+    box-shadow: 0 0  40px rgb(45, 138, 149) ;
+}
+.home .navcontentp {
+    display: flex;
+    line-height: 40px;
+    flex-direction: column;
+    gap: 20px;
+}
+.home .navcontentp h2{
+    color: #eef;
+}
+.home .navcontentp span{
+    color: rgb(52, 52, 106);
+    font-size: 27px;
+}
+.home .navcontentp h1{
+    color: #eef;
+    font-weight: 700;
+}
+.home .navcontentp p {
+    line-height: 20px;
+    width: 550px;
+    color: #eef;
+    font-weight: 400;
+    font-size: 15px;
+}
+.home .navcontentp .navcontenti{
+    display: flex;
+    gap: 1rem;
+}
+.home .navcontentp .navcontenti a{
+    border: 2px solid rgb(140, 136, 181);
+    width: 30px;
+    border-radius: 70%;
+    text-align: center;
+}
+.navcontentp button ,
+.about button ,
+a button ,
+.form button {
+    width: 120px;
+    height: 30px;
+    border-radius: 200px;
+    background-color: rgb(187, 171, 203);
+    color: rgb(20, 20, 37);
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 0 20px rgb(175, 129, 221) ;
+}
+.cv {
+    display: flex;
+    gap:100px;
+    margin-top: 10px;
+}
+.about{
+    background-color: rgb(24, 18, 29);
+}
+.about .content{
+    height: 100vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+/* .about img{
+    margin-top: 10px;
+} */
+.about h1{
+    color: #eef;
+    margin-bottom: 10px;
+    font-size: 50px;
+}
+.about h3{
+    color: #eef;
+    margin-bottom: 20px;
+    font-size: 25px;
+    font-weight: 600;
+}
+.about p{
+    line-height: 20px;
+    width: 600px;
+    color: #eef;
+    font-weight: 400;
+    font-size: 15px;
+}
+.about button {
+    margin-top: 30px;
+}
+.about span{
+    color: rgb(52, 52, 106);
+}
+.services .content {
+    height: 100vh;
+    background-color: rgb(24, 18, 29);
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    align-items: center;
+    justify-content: center;
+}
+.services .content .img{
+    display: flex;
+    gap:2rem;
+    flex-wrap: wrap;
+}
+.services .content .img div{
+    width: 350px;
+    padding: 10px;
+    border: 2px solid rgb(140, 136, 181);
+    /* height: 200px; */
+    border-radius: 10px;
+    box-shadow: 0 10px 40px rgb(81, 17, 102)
+}
+.services .content .img p{
+    width: 300px;
+    color: #eef;
+    font-weight: 300;
+    padding-left: 10px;
+    margin-bottom: 10px;
+}
+.services .content .img h1{
+    color: rgb(176, 176, 192);
+    font-size: 30px;
+    padding-left: 10px;
+    margin-bottom: 10px;
+}
+.services .content .img i{
+    color: rgb(140, 136, 181);
+    padding-left: 10px;
+    font-size: 30px;
+    margin-bottom: 10px;
+    padding-left: 10px;
+
+}
+.services .content .img button{
+    width: 120px;
+    height: 30px;
+    border-radius: 200px;
+    background-color: rgb(187, 171, 203);
+    color: rgb(20, 20, 37);
+    border: none;
+    cursor: pointer;
+    margin-top: 7px;
+    box-shadow: 0 0 15px #00e5ff ;
+
+}
+.services .content h1{
+    color: rgb(154, 121, 185);
+    font-size: 50px;
+}
+.services .content h1 span{
+    color: #eef;
+    font-size: 50px;
+}
+.skills .content{
+    height: 60vh;
+    background-color: rgb(24, 18, 29);
+}
+.skills .content{
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    justify-content: center;
+    align-items: center;
+    padding-top: 100px;
+}
+.skillscontent{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 7rem;
+}
+.techskill ,
+.nonskill{
+    border: 1px solid rgb(82, 40, 40);
+    width: 500px;
+    height: 200px;
+    background-color: rgb(32, 24, 39);;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 35px;
+    gap: 20px;
+}
+.skills .skill ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    width: 70%;
+    padding-left: 50px;
+}
+.skills{
+    color: #eef;
+}
+.hp h1{
+    font-size: 40px;
+    text-transform: uppercase;
+}
+.hp p{
+    font-weight: 400;
+    font-size: 25px;
+    color: rgb(92, 81, 103);
+    text-transform: uppercase;
+}
+.hp span {
+    color: rgb(154, 121, 185);
+}
+.projects .content {
+    height: 100vh;
+    background-color: rgb(24, 18, 29);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 4rem;
+}
+.projectcontent {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+.card img{
+    width: 330px;
+    height: 250px;
+    border-radius: 10px;
+}
+.projects h1{
+    font-size: 45px;
+    color: rgb(154, 121, 185);
+    margin-top: 10px;
+}
+.card p{
+    width: 350px;
+}
+.overlay {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    color: #eef;
+    position: absolute;
+    top: 0;
+    display: none;
+    width: 100%;
+    height:250px;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: 600;
+}
+.card:hover .overlay {
+    display: block;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0a3d3d;
+    opacity: .8;
+    background:linear-gradient(transparent,#486568);
+    color: #eef;
+}
+.card {
+    position: relative;
+}
+.overlay p{
+    width: 300px;
+    font-size: 20px;
+}
+.contact .content{
+    height: 100vh;
+    background-color: rgb(24, 18, 29);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+    color: #eef;
+}
+.p .pp {
+    width: 600px;
+    font-size: 17px;
+}
+.contactcontent {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+}
+.contactcontent input  ,
+#text {
+    width: 600px;
+    height: 30px;
+    display: block;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 5px;
+    background-color: #0a3d3d;
+    border: none;
+    color: black;
+}
+#text  {
+    height: 150px;
+}
+.form button {
+    width: 620px;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 5px;
+    height: 50px;
+}
+.p {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.navcontenti{
+    display: flex;
+    gap: 1rem;
+}
+.contact .navcontenti a{
+    border: 2px solid rgb(140, 136, 181);
+    width: 30px;
+    height: 30px;
+    border-radius: 70%;
+    text-align: center;
+}
+.contact .navcontenti a i{
+    margin: 4px;
+    padding: 4px 0;
+}
+.p h1 {
+    font-size: 25px;
+    padding-bottom:5px;
+}
+.footer {
+    height: 30px;
+    width: 100%;
+    align-items: center;
+    background-color: #0a3d3d;
+    display: flex;
+    justify-content: center;
+    color: #eef;
+}
+.nav .navcon ul :hover {
+    border-bottom: 4px solid rgb(140, 136, 181);
+    padding-bottom: 10px;
+}
+.menu-btn{
+    display: none;
+}
+@media (max-width: 768px) {
+    body{
+        background-color: rgb(20, 20, 42);
+    }
+    .nav{
+        height: 10vh;
+        width: 100%;
+    }
+    .menu-btn{
+        display: block;
+        color: transparent;
+    }
+    .navcon{
+        position: absolute;
+        top: 70px;
+        width: 100%;
+        background:linear-gradient(transparent,#222f30);
+        text-align: center;
+        display: none;
+        height: 170px;
+    }
+    .navcon ul {
+        flex-direction: column;
+        gap: 10px;
+        font-size: 13px;
+    }
+    .active{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        behavior: smooth;
+    }
+    .home .navcontent {
+        flex-direction: column;
+        height: auto;
+    }
+    .home .navcontent h2 ,.home .navcontent h1 {
+        padding: 5px;
+    }
+    .home .navcontent p{
+        padding: 5px;
+        width: 250px;
+    }
+    .home .navcontent img {
+        width: 300px;
+        height: 300px;
+        margin-top: 40px;
+    }
+    .about .content{
+        height: 74vh;
+    }
+    .about .content img{
+        display: none;
+    }
+    .about .content .contentp p {
+        width: 350px;
+    }
+    .services .content {
+        gap: 10px;
+        height: 120vh;
+    }
+    .services .content .img {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+    }
+    .services .content .img div {
+        width: 300px;
+        padding: 10px;
+        border: 2px solid rgb(140, 136, 181);
+        border-radius: 10px;
+        box-shadow: 0 10px 40px rgb(81, 17, 102)
+    }
+    .services .content .img p{
+        width: 280px;
+        color: #eef;
+    }
+    .skills .content{
+        height: 100vh;
+        background-color: rgb(24, 18, 29);
+    }
+    .skills .skillscontent{
+        flex-direction: column;
+        gap: 10px;
+    }
+    .techskill ,
+    .nonskill{
+        width: 350px;
+        height: 250px;
+    }
+    .hp{
+        text-align: center;
+    }
+    .projects .content {
+        height: 150vh;
+    }
+    .projects .content .projectcontent{
+        flex-direction: column;
+    }
+    .contact .content{
+        height: 120vh;
+        gap: 2rem;
+    }
+    .contact .content .contactcontent{
+        flex-direction: column;
+        gap: 10px;
+    }
+    .contact .content .p .pp{
+        width: 280px;
+    }
+    form {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+    }
+    .contactcontent input  ,
+    #text{
+        width: 280px;
+    }
+    .form button{
+    width: 300px;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 5px;
+    height: 50px;
+    }
+}
